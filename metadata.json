@@ -1,0 +1,6 @@
+{
+  "name": "BK Peduli Murid — SMP Negeri 1 Kota Pontianak",
+  "description": "Aplikasi pencatatan, pemantauan, tindak lanjut, grafik rekap, dan pelaporan Bimbingan dan Konseling peserta didik SMP Negeri 1 Kota Pontianak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
